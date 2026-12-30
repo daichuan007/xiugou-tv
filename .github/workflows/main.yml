@@ -10,7 +10,8 @@ jobs:
           channel: stable
       - name: restore icon
         shell: pwsh
-        run: [IO.File]::WriteAllBytes("windows/runner/resources/app_icon.ico", [Convert]::FromBase64String((Get-Content icon.b64 -Raw)))
+        run: |
+          [IO.File]::WriteAllBytes("windows/runner/resources/app_icon.ico", [Convert]::FromBase64String((Get-Content icon.b64 -Raw)))
       - run: flutter config --enable-windows-desktop
       - run: flutter pub get
       - run: flutter build windows --release
