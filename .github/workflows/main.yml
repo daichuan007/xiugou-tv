@@ -1,0 +1,26 @@
+name: build-windows
+on: [workflow_dispatch, push]
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+      - name: restore icon
+        shell: pwsh
+        run: [IO.File]::WriteAllBytes("windows/runner/resources/app_icon.ico", [Convert]::FromBase64String((Get-Content icon.b64 -Raw)))
+      - run: flutter config --enable-windows-desktop
+      - run: flutter pub get
+      - run: flutter build windows --release
+      - name: package
+        shell: pwsh
+        run: |
+          $rel = "build/windows/x64/runner/Release"
+          Copy-Item -Recurse companion "$rel/companion" -ErrorAction SilentlyContinue
+          Compress-Archive -Path "$rel/*" -DestinationPath chuange-yingshi-windows.zip
+      - uses: actions/upload-artifact@v4
+        with:
+          name: chuange-yingshi-windows
+          path: chuange-yingshi-windows.zip
