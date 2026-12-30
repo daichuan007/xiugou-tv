@@ -12,6 +12,7 @@ jobs:
         shell: pwsh
         run: |
           [IO.File]::WriteAllBytes("windows/runner/resources/app_icon.ico", [Convert]::FromBase64String((Get-Content icon.b64 -Raw)))
+          [IO.File]::WriteAllBytes("assets/icons/app_icon.png", [Convert]::FromBase64String((Get-Content appicon.b64 -Raw)))
       - run: flutter config --enable-windows-desktop
       - run: flutter pub get
       - run: flutter build windows --release
