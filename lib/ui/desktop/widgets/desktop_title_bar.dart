@@ -225,7 +225,7 @@ class DesktopTitleBar extends StatelessWidget {
                                         Flexible(
                                           child: ArtworkForeground(
                                             builder: (context, ink) => Text(
-                                              '修狗TV',
+                                              '川哥影视',
                                               maxLines: 1,
                                               overflow: TextOverflow.ellipsis,
                                               style: Theme.of(context)

@@ -4708,7 +4708,7 @@ class XiugouTvApp extends ConsumerWidget {
 
     return MaterialApp(
       navigatorKey: desktopCloseNavigatorKey,
-      title: '修狗TV',
+      title: '川哥影视',
       debugShowCheckedModeBanner: false,
       themeAnimationDuration: Duration.zero,
       theme: buildAppTheme(

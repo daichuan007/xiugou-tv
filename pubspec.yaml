@@ -1,5 +1,5 @@
 name: xiugou_tv
-description: "修狗TV - Windows 桌面端影视聚合播放器（Flutter + JVM 解析层）"
+description: "川哥影视 - Windows 桌面端影视聚合播放器（Flutter + JVM 解析层）"
 publish_to: "none"
 version: 1.6.0
 

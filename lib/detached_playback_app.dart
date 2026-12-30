@@ -871,7 +871,7 @@ class DetachedPlaybackClient {
         }
         history.synchronize((snapshot['historyText'] as List? ?? const []).cast<String>());
         _synchronizeText(snapshot['searchText'] as String? ?? '');
-        await windowManager.setTitle(spec.title == null ? '修狗TV · 播放' : '${spec.title} · 修狗TV');
+        await windowManager.setTitle(spec.title == null ? '川哥影视 · 播放' : '${spec.title} · 川哥影视');
         await windowManager.show();
         await windowManager.focus();
         await _publishStatus();

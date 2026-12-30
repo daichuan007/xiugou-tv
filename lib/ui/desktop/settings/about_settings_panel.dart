@@ -148,7 +148,7 @@ class _AboutPanelState extends State<AboutPanel> {
       context,
       title: '重置所有设置',
       message:
-          '将清空修狗TV 的全部数据并恢复到刚安装的状态：所有设置、播放历史、收藏、配置源、直播源、'
+          '将清空川哥影视 的全部数据并恢复到刚安装的状态：所有设置、播放历史、收藏、配置源、直播源、'
           '片头片尾记录、壁纸、本地备份与缓存，以及各站源里的网盘登录状态（需重新扫码）都会被删除，且无法恢复。\n应用随后自动重启。是否继续？',
       confirmLabel: '全部清空并重启',
       confirmKey: const ValueKey('about-reset-confirm'),
@@ -325,7 +325,7 @@ class _AboutPanelState extends State<AboutPanel> {
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
                       Text(
-                        '修狗TV',
+                        '川哥影视',
                         style: TextStyle(
                           fontSize: context.isGlass ? 21 : AppType.h2,
                           fontWeight: FontWeight.w600,

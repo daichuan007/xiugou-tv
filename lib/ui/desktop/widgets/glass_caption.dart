@@ -163,7 +163,7 @@ extension _CaptionControls on DesktopTitleBar {
                                   Flexible(
                                     flex: 1,
                                     child: Text(
-                                      settings ? '设置' : '修狗TV',
+                                      settings ? '设置' : '川哥影视',
                                       maxLines: 1,
                                       overflow: TextOverflow.ellipsis,
                                       style: TextStyle(
